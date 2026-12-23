@@ -1,5 +1,5 @@
 {
-  "lastRunUtc": "2026-12-22T21:08:41.3348680Z",
+  "lastRunUtc": "2026-12-23T01:21:44.8856177Z",
   "maxPagesUsed": 80,
   "delayMsUsed": 2200,
   "minIntervalMinutes": 10,
@@ -10,8 +10,8 @@
   "maxUserPostsPerWindow": 2,
   "maxDetailLookupsPerRun": 6,
   "detailDelayMs": 1500,
-  "detailLookupsTried": 54,
-  "detailLookupsSucceeded": 53,
+  "detailLookupsTried": 1,
+  "detailLookupsSucceeded": 0,
   "maxStaleValidationsPerRun": 120,
   "staleDetailValidationsTried": 120,
   "removedInvalidDetail404Count": 0,
@@ -19,8 +19,8 @@
   "windowMinutes": 30,
   "unresolvedNewPostQuarantineMinutes": 60,
   "burstBlockedOwnerCount": 37,
-  "count": 4575,
-  "filteredByKeywordCount": 482,
+  "count": 4561,
+  "filteredByKeywordCount": 481,
   "filteredByUserCount": 0,
   "filteredBySpamCount": 196,
   "filteredByOwnerBurstCount": 196,
@@ -28,6 +28,6 @@
   "filteredByOwnerWindowBurstCount": 196,
   "filteredByTitleWindowBurstCount": 0,
   "filteredByUnresolvedNewCount": 0,
-  "filteredCount": 678,
+  "filteredCount": 677,
   "burstBlockedTitleKeyCount": 0
 }
